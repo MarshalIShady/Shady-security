@@ -19,7 +19,6 @@
 
         ::selection { background: #ff2a6d; color: #0a0a0f; }
 
-        /* Matrix-style scanline overlay */
         body::before {
             content: '';
             position: fixed;
@@ -41,7 +40,6 @@
             padding: 0 24px;
         }
 
-        /* ── Header ── */
         header {
             padding: 32px 0 16px;
             border-bottom: 1px solid rgba(255, 42, 109, 0.15);
@@ -83,7 +81,6 @@
 
         nav a:hover { color: #ff2a6d; }
 
-        /* ── Hero ── */
         .hero {
             padding: 100px 0 80px;
             text-align: center;
@@ -145,7 +142,6 @@
             text-transform: uppercase;
         }
 
-        /* ── Sections ── */
         section { padding: 80px 0; }
 
         .section-label {
@@ -170,7 +166,6 @@
             margin-bottom: 48px;
         }
 
-        /* ── What I Do ── */
         .service-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -224,7 +219,6 @@
             text-align: center;
         }
 
-        /* ── How It Works ── */
         .steps {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
@@ -273,7 +267,6 @@
             color: #6a6a7a;
         }
 
-        /* ── Why Me ── */
         .stats {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -312,7 +305,6 @@
 
         .trust-note strong { color: #d0d0d8; }
 
-        /* ── Portfolio Table ── */
         .table-wrap {
             overflow-x: auto;
             border: 1px solid rgba(255, 255, 255, 0.04);
@@ -397,7 +389,6 @@
             border-color: #ff2a6d;
         }
 
-        /* ── Contact ── */
         .contact-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -508,7 +499,6 @@
 
         .contact-form button:hover { opacity: 0.85; }
 
-        /* ── Footer ── */
         footer {
             border-top: 1px solid rgba(255, 255, 255, 0.04);
             padding: 32px 0;
@@ -522,7 +512,6 @@
         footer a { color: #3a3a4a; text-decoration: none; }
         footer a:hover { color: #ff2a6d; }
 
-        /* ── Responsive ── */
         @media (max-width: 768px) {
             header .container { flex-direction: column; gap: 16px; }
             nav a { margin: 0 12px; font-size: 11px; }
@@ -541,7 +530,6 @@
 </head>
 <body>
 
-<!-- ═══ HEADER ═══ -->
 <header>
     <div class="container">
         <div class="logo">redcell<span>://</span></div>
@@ -554,7 +542,6 @@
     </div>
 </header>
 
-<!-- ═══ HERO ═══ -->
 <section class="hero">
     <div class="container">
         <div class="badge">⚡ Offensive Security Operations</div>
@@ -569,7 +556,6 @@
     </div>
 </section>
 
-<!-- ═══ SERVICES ═══ -->
 <section id="services">
     <div class="container">
         <div class="section-label">// Services</div>
@@ -614,7 +600,6 @@
     </div>
 </section>
 
-<!-- ═══ PROCESS ═══ -->
 <section id="process">
     <div class="container">
         <div class="section-label">// Process</div>
@@ -648,7 +633,6 @@
     </div>
 </section>
 
-<!-- ═══ TRUST / STATS ═══ -->
 <section id="trust">
     <div class="container">
         <div class="section-label">// Credentials</div>
@@ -679,7 +663,6 @@
     </div>
 </section>
 
-<!-- ═══ PORTFOLIO ═══ -->
 <section id="portfolio">
     <div class="container">
         <div class="section-label">// Portfolio</div>
@@ -703,7 +686,6 @@
                     </tr>
                 </thead>
                 <tbody id="portfolio-rows">
-                    <!-- populated by JS -->
                 </tbody>
             </table>
         </div>
@@ -713,27 +695,30 @@
     </div>
 </section>
 
-<!-- ═══ CONTACT ═══ -->
 <section id="contact">
     <div class="container">
         <div class="section-label">// Contact</div>
         <h2 class="section-title">Get in touch</h2>
         <p class="section-sub">
-            Ready to test your security? Drop a message through the channel you prefer.
+            Ready to test your security? Reach out via Telegram or Session (Simplex).
         </p>
 
         <div class="contact-grid">
             <div class="contact-left">
                 <h4>Direct channels</h4>
-                <p>Encrypted communication is strongly preferred.</p>
+                <p>Encrypted communication is strongly preferred — Telegram and Session (Simplex) are the fastest ways to reach me.</p>
 
                 <div class="contact-method">
-                    <span class="key">Session</span>
-                    <span class="value"><a href="#">05b7a8...f91c</a></span>
+                    <span class="key">Telegram</span>
+                    <span class="value"><a href="https://t.me/cryptoleadpl">@cryptoleadpl</a></span>
                 </div>
                 <div class="contact-method">
-                    <span class="key">Matrix</span>
-                    <span class="value"><a href="#">@redcell:matrix.local</a></span>
+                    <span class="key">Session</span>
+                    <span class="value">05090fdea6176e9768646cfa1c8f93ce07e86b9265d0843ac74b7830e539339228</span>
+                </div>
+                <div class="contact-method">
+                    <span class="key">Simplex</span>
+                    <span class="value"><a href="https://smp10.simplex.im/a#wXfiEkefekCCVXFW_joAhIzuhrhMNYKv1E-3YZYykRk">Simplex Contact</a></span>
                 </div>
                 <div class="contact-method">
                     <span class="key">XMR</span>
@@ -742,10 +727,6 @@
                 <div class="contact-method">
                     <span class="key">PGP</span>
                     <span class="value"><a href="#">0xA1B2...C3D4</a></span>
-                </div>
-                <div class="contact-method">
-                    <span class="key">Proof</span>
-                    <span class="value">Signed timestamp available on request</span>
                 </div>
 
                 <h4 style="margin-top: 36px;">Verified on</h4>
@@ -758,10 +739,10 @@
 
                 <label for="channel">Preferred contact method</label>
                 <select id="channel">
-                    <option>Session ID</option>
-                    <option>Matrix / Element</option>
                     <option>Telegram</option>
-                    <option>Signal</option>
+                    <option>Session ID</option>
+                    <option>Simplex</option>
+                    <option>Matrix / Element</option>
                     <option>Email (PGP)</option>
                 </select>
 
@@ -780,7 +761,6 @@
     </div>
 </section>
 
-<!-- ═══ FOOTER ═══ -->
 <footer>
     <div class="container">
         <p>redcell <span style="color:#ff2a6d;">//</span> offensive security operations &mdash; 2026</p>
@@ -788,7 +768,6 @@
 </footer>
 
 <script>
-// ── Portfolio Data ──
 const portfolioData = [
     ["1001connections.com",      "CSV",  "$8,489",  "2025-02-26", "23.72 GB",  "49,879,289", "Complete Database Dump", "Internal Database Leak"],
     ["14p.com.br",               "JSON", "$8,106",  "2025-05-02", "3.8 GB",    "480,906",    "Customer Records",       "Custom Target Operation"],
